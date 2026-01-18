@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: hello-world-api
-          image: carlosfn224/hello-world-api:v2
+          image: carlosfn224/hello-world-api:v3
           ports:
             - containerPort: 3000
 
